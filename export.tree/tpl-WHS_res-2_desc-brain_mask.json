@@ -1,3 +1,0 @@
-{
-  "Description": "The res-1 mask resampled to 0.1 mm. Brain mask whose making is not recorded (added in March 2020). It contains the atlas-Osen2019 brain mask, with the same extent, plus parts of tracts and unlabeled voxels around it. The res-2 desc-BrainCerebellumExtraction mask and desc-brain probseg derive from it."
-}
