@@ -6,13 +6,13 @@
     "Johnson GA",
     "Bjaalie JG"
   ],
-  "BIDSVersion": "1.1.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "MacNicol E",
     "Esteban O"
   ],
   "Identifier": "WHS",
-  "License": "CC-by-nc-sa-4.0 International",
+  "License": "CC-BY-4.0",
   "Name": "Waxholm Space atlas of the Sprague Dawley rat brain",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuroimage.2014.04.001",
@@ -21,7 +21,7 @@
     "https://doi.org/10.1016/j.neuroimage.2019.05.016"
   ],
   "Species": "Rattus norvegicus",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "res": {
     "1": {
       "origin": [

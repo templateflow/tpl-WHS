@@ -1,0 +1,2 @@
+atlas_id	name	license	description	authors	curators	references_and_links	readme
+atlas-Osen2019	Waxholm Space atlas of the Sprague Dawley rat brain, version 3	CC-BY-4.0	Version 3 of the Waxholm Space atlas of the Sprague Dawley rat brain, with the delineations of the auditory system by Osen et al. (2019).	["Osen KK", "Imad J", "Wennberg AE", "Papp EA", "Leergaard TB"]	["Esteban O"]	["https://doi.org/10.1016/j.neuroimage.2019.05.016", "https://www.nitrc.org/projects/whs-sd-atlas"]	docs/atlases/Osen2019.md
