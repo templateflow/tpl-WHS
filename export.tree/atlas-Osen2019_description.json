@@ -1,0 +1,19 @@
+{
+  "Name": "Waxholm Space atlas of the Sprague Dawley rat brain, version 3",
+  "License": "CC-BY-4.0",
+  "Description": "Version 3 of the Waxholm Space atlas of the Sprague Dawley rat brain, with the delineations of the auditory system by Osen et al. (2019).",
+  "Authors": [
+    "Osen KK",
+    "Imad J",
+    "Wennberg AE",
+    "Papp EA",
+    "Leergaard TB"
+  ],
+  "Curators": [
+    "Esteban O"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2019.05.016",
+    "https://www.nitrc.org/projects/whs-sd-atlas"
+  ]
+}

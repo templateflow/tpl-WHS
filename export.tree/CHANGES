@@ -1,0 +1,28 @@
+2.0.0 2026-12-10
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 11 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-4.0 (was 'CC-by-nc-sa-4.0 International'); LICENSE holds
+    the text of CC-BY-4.0.
+  - Atlases: tpl-WHS_atlases.tsv describes the atlases (each row generates its
+    atlas-<label>_description.json).
+  - New files: README.md, docs/atlases/Osen2019.md,
+    tpl-WHS_atlas-Osen2019_desc-cerebrum_dseg.tsv, tpl-WHS_atlas-Osen2019_dseg.tsv,
+    tpl-WHS_atlas-Osen2019_res-1_desc-brain_mask.json,
+    tpl-WHS_atlas-Osen2019_res-2_desc-brain_mask.json, tpl-WHS_desc-tissues_dseg.tsv,
+    tpl-WHS_res-1_desc-brain_mask.json, tpl-WHS_res-1_desc-v2brain_mask.json,
+    tpl-WHS_res-2_desc-brain_mask.json, tpl-WHS_res-2_desc-tissues_dseg.json,
+    tpl-WHS_res-2_desc-v2brain_mask.json.
+
+## Wed Dec  9 00:00:00 2026 - T2star values of the Waxholm Space template; codes
+The two T2star images hold the values of the Waxholm Space T2* template again, as float32. res-1 is
+WHS_SD_rat_T2star_v1.01.nii.gz from NITRC (https://www.nitrc.org/projects/whs-sd-atlas,
+MRI_DTI_template/v1.01), voxel for voxel; res-2 samples it by trilinear interpolation at the
+centres of the 0.1 mm grid (scripts/restore_t2star.py). The previous copies held those values cut
+to int16 without rounding (for res-2, by scripts/sanitize.py); the previous res-2 equals the
+truncation of the new one in 99.6% of its voxels and differs by 1 in the rest. The res-1 file grows
+from 449 MB to 943 MB.
+The sform and qform of all 14 images now carry code 5 (template) instead of 4 (MNI152)
+(scripts/set_xform_codes.py changes only those two header fields); the other 12 images keep their
+data bit for bit.
